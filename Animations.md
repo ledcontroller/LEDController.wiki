@@ -1,5 +1,3 @@
-# List of Animations
-
 * [Blink](#Blink)
 * [CenterToSide](#CenterToSide)
 * Fade
