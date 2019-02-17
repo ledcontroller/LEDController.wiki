@@ -6,7 +6,7 @@
 * Static
 
 ## Blink
-LEDs cycle trought colors
+LEDs cycle trough colors
 ```json
 {
     "token": "SUPERSECRETCODE",
@@ -24,7 +24,7 @@ LEDs cycle trought colors
 - **colors**: array containing the different colors
 
 ## CenterToSide
-LEDs flow from the center of the Strip to the edges on both sides
+LEDs flow from the center of the Strip to the edges of the strip
 ```json
 {
     "token": "SUPERSECRETCODE",
@@ -38,5 +38,5 @@ LEDs flow from the center of the Strip to the edges on both sides
     }
 }
 ```
-- **duration**: number of updates it takes to completely cover all LEDs
+- **duration**: number of update-cycles it takes to completely cover all LEDs
 - **colors**: array containing the different colors
